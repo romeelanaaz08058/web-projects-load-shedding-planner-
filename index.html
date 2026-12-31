@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bijli Planner - Today</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">⚡ Bijli Planner</div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Today</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="tasks.html">My tasks</a>
+    </nav>
+
+    <button id="darkBtn" class="dark-btn">🌙 Dark</button>
+  </header>
+  <!-- Main Content -->
+  <main class="container">
+
+    <h1>Today's Power</h1>
+    <p id="todayDate" class="date-text"></p>
+
+    <!-- Area Select -->
+    <div class="card area-card">
+      <label for="areaSelect">Your area</label>
+      <select id="areaSelect" aria-label="Choose your area"></select>
+    </div>
+
+    <p id="appError" class="error-text" role="alert" hidden></p>
+
+    <!-- Power Status -->
+    <div class="card status-card">
+      <div id="statusIcon" class="status-icon">💡</div>
+      <h2 id="statusTitle">Loading power status...</h2>
+      <p id="statusText">Loading today's schedule</p>
+      <div id="countdown" class="countdown">--:--:--</div>
+      <p class="countdown-label">left</p>
+    </div>
+
+    <!-- 24 Hour Strip -->
+    <div class="card">
+      <h3>24-hour view</h3>
+
+      <div id="hourStrip" class="hour-strip"></div>
+
+      <div class="strip-labels">
+        <span>12 am</span>
+        <span>6 am</span>
+        <span>12 pm</span>
+        <span>6 pm</span>
+        <span>12 am</span>
+      </div>
+
+      <div class="legend">
+        <span><i class="box green"></i> Power on</span>
+        <span><i class="box dark"></i> Load-shedding</span>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

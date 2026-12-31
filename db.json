@@ -1,0 +1,426 @@
+{
+  "areas": [
+    {
+      "id": "model-town-a",
+      "name": "Model Town A"
+    },
+    {
+      "id": "model-town-b",
+      "name": "Model Town B"
+    },
+    {
+      "id": "satellite-town",
+      "name": "Satellite Town"
+    },
+    {
+      "id": "cantt",
+      "name": "Cantt"
+    },
+    {
+      "id": "university-area",
+      "name": "University Area"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "model-town-a-mon",
+      "area": "model-town-a",
+      "day": "Mon",
+      "offHours": [
+        2,
+        3,
+        9,
+        10,
+        14,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "model-town-a-tue",
+      "area": "model-town-a",
+      "day": "Tue",
+      "offHours": [
+        3,
+        4,
+        10,
+        11,
+        15,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "model-town-a-wed",
+      "area": "model-town-a",
+      "day": "Wed",
+      "offHours": [
+        4,
+        5,
+        11,
+        12,
+        16,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "model-town-a-thu",
+      "area": "model-town-a",
+      "day": "Thu",
+      "offHours": [
+        5,
+        6,
+        12,
+        13,
+        17,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "model-town-a-fri",
+      "area": "model-town-a",
+      "day": "Fri",
+      "offHours": [
+        0,
+        6,
+        7,
+        13,
+        14,
+        18,
+        23
+      ]
+    },
+    {
+      "id": "model-town-b-mon",
+      "area": "model-town-b",
+      "day": "Mon",
+      "offHours": [
+        3,
+        4,
+        10,
+        11,
+        15,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "model-town-b-tue",
+      "area": "model-town-b",
+      "day": "Tue",
+      "offHours": [
+        4,
+        5,
+        11,
+        12,
+        16,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "model-town-b-wed",
+      "area": "model-town-b",
+      "day": "Wed",
+      "offHours": [
+        5,
+        6,
+        12,
+        13,
+        17,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "model-town-b-thu",
+      "area": "model-town-b",
+      "day": "Thu",
+      "offHours": [
+        0,
+        6,
+        7,
+        13,
+        14,
+        18,
+        23
+      ]
+    },
+    {
+      "id": "model-town-b-fri",
+      "area": "model-town-b",
+      "day": "Fri",
+      "offHours": [
+        0,
+        1,
+        7,
+        8,
+        14,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "satellite-town-mon",
+      "area": "satellite-town",
+      "day": "Mon",
+      "offHours": [
+        4,
+        5,
+        11,
+        12,
+        16,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "satellite-town-tue",
+      "area": "satellite-town",
+      "day": "Tue",
+      "offHours": [
+        5,
+        6,
+        12,
+        13,
+        17,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "satellite-town-wed",
+      "area": "satellite-town",
+      "day": "Wed",
+      "offHours": [
+        0,
+        6,
+        7,
+        13,
+        14,
+        18,
+        23
+      ]
+    },
+    {
+      "id": "satellite-town-thu",
+      "area": "satellite-town",
+      "day": "Thu",
+      "offHours": [
+        0,
+        1,
+        7,
+        8,
+        14,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "satellite-town-fri",
+      "area": "satellite-town",
+      "day": "Fri",
+      "offHours": [
+        1,
+        2,
+        8,
+        9,
+        15,
+        16,
+        20
+      ]
+    },
+    {
+      "id": "cantt-mon",
+      "area": "cantt",
+      "day": "Mon",
+      "offHours": [
+        5,
+        6,
+        12,
+        13,
+        17,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "cantt-tue",
+      "area": "cantt",
+      "day": "Tue",
+      "offHours": [
+        0,
+        6,
+        7,
+        13,
+        14,
+        18,
+        23
+      ]
+    },
+    {
+      "id": "cantt-wed",
+      "area": "cantt",
+      "day": "Wed",
+      "offHours": [
+        0,
+        1,
+        7,
+        8,
+        14,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "cantt-thu",
+      "area": "cantt",
+      "day": "Thu",
+      "offHours": [
+        1,
+        2,
+        8,
+        9,
+        15,
+        16,
+        20
+      ]
+    },
+    {
+      "id": "cantt-fri",
+      "area": "cantt",
+      "day": "Fri",
+      "offHours": [
+        2,
+        3,
+        9,
+        10,
+        16,
+        17,
+        21
+      ]
+    },
+    {
+      "id": "university-area-mon",
+      "area": "university-area",
+      "day": "Mon",
+      "offHours": [
+        0,
+        6,
+        7,
+        13,
+        14,
+        18,
+        23
+      ]
+    },
+    {
+      "id": "university-area-tue",
+      "area": "university-area",
+      "day": "Tue",
+      "offHours": [
+        0,
+        1,
+        7,
+        8,
+        14,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "university-area-wed",
+      "area": "university-area",
+      "day": "Wed",
+      "offHours": [
+        1,
+        2,
+        8,
+        9,
+        15,
+        16,
+        20
+      ]
+    },
+    {
+      "id": "university-area-thu",
+      "area": "university-area",
+      "day": "Thu",
+      "offHours": [
+        2,
+        3,
+        9,
+        10,
+        16,
+        17,
+        21
+      ]
+    },
+    {
+      "id": "university-area-fri",
+      "area": "university-area",
+      "day": "Fri",
+      "offHours": [
+        3,
+        4,
+        10,
+        11,
+        17,
+        18,
+        22
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "name": "Charge phone and power bank",
+      "needsPower": true,
+      "start": 360,
+      "duration": 60,
+      "done": true
+    },
+    {
+      "id": "3",
+      "name": "Charge laptop",
+      "needsPower": true,
+      "start": 900,
+      "duration": 60,
+      "done": false
+    },
+    {
+      "id": "4",
+      "name": "Iron uniforms",
+      "needsPower": true,
+      "start": 960,
+      "duration": 45,
+      "done": false
+    },
+    {
+      "id": "5",
+      "name": "Fill water tank (motor)",
+      "needsPower": true,
+      "start": 1260,
+      "duration": 30,
+      "done": false
+    },
+    {
+      "name": "paper preperation",
+      "needsPower": true,
+      "start": 780,
+      "duration": 45,
+      "done": true,
+      "id": "yFWgMq3"
+    },
+    {
+      "name": "test preperation",
+      "needsPower": true,
+      "start": 840,
+      "duration": 120,
+      "done": false,
+      "id": "kq3pDpy"
+    }
+  ]
+}

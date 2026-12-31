@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bijli Planner - My Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">⚡ Bijli Planner</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Today</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="tasks.html" class="active">My tasks</a>
+    </nav>
+
+    <button id="darkBtn" class="dark-btn">🌙 Dark</button>
+  </header>
+
+  <main class="container">
+    <h1>My day plan</h1>
+    <p class="date-text">Tasks that need power sit in green hours.</p>
+    <p id="appError" class="error-text" role="alert" hidden></p>
+
+    <div class="card">
+
+      <div class="task-toolbar">
+        <input type="search" id="searchInput" placeholder="Search task..." aria-label="Search tasks">
+
+        <select id="filterSelect">
+          <option value="all">All tasks</option>
+          <option value="power">Needs power</option>
+          <option value="no-power">No power needed</option>
+          <option value="done">Done</option>
+          <option value="pending">Pending</option>
+        </select>
+
+        <button id="addTaskBtn" class="primary-btn">+ Add task</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+
+      <p id="emptyText" class="empty-text" style="display:none;">
+        No task found.
+      </p>
+
+    </div>
+  </main>
+
+  <!-- Add Task Modal -->
+  <div id="taskModal" class="modal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+      <div class="modal-header">
+        <h2 id="modalTitle">Add a task</h2>
+        <button id="closeModal" class="close-btn">&times;</button>
+      </div>
+
+      <form id="taskForm">
+        <label for="taskName">Task</label>
+        <input type="text" id="taskName" placeholder="Iron uniforms" required>
+
+        <div class="form-row">
+          <div>
+            <label for="needsPower">Needs power?</label>
+            <select id="needsPower">
+              <option value="yes">Yes</option>
+              <option value="no">No</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="duration">How long (min)</label>
+            <input type="number" id="duration" value="45" min="5" max="720" step="1" required>
+          </div>
+        </div>
+
+        <div id="bestSlot" class="best-slot">
+          Choose task details to see an available slot.
+        </div>
+
+        <div class="modal-buttons">
+          <button type="button" id="cancelBtn" class="cancel-btn">Cancel</button>
+          <button type="submit" class="primary-btn">Add to plan</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <div class="toast-header">
+      <strong id="toastTitle">Planned</strong>
+      <button id="closeToast" type="button" aria-label="Close notification">&times;</button>
+    </div>
+    <p id="toastText"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bijli Planner - Schedule</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">⚡ Bijli Planner</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Today</a>
+      <a href="schedule.html" class="active">Schedule</a>
+      <a href="tasks.html">My tasks</a>
+    </nav>
+
+    <button id="darkBtn" class="dark-btn">🌙 Dark</button>
+  </header>
+
+  <main class="container">
+    <h1>Weekly schedule</h1>
+    <p class="date-text">Green hours mean power on, dark hours mean load-shedding.</p>
+
+    <!-- Filters -->
+    <div class="schedule-filters weekly-filters">
+      <select id="areaSelect" aria-label="Choose your area"></select>
+
+      <select id="daySelect" aria-label="Filter by day">
+        <option value="all">All weekdays</option>
+        <option value="Mon">Monday</option>
+        <option value="Tue">Tuesday</option>
+        <option value="Wed">Wednesday</option>
+        <option value="Thu">Thursday</option>
+        <option value="Fri">Friday</option>
+      </select>
+
+      <select id="weekSelect">
+        <option value="this-week">This week</option>
+        <option value="next-week">Next week</option>
+      </select>
+    </div>
+    <p id="appError" class="error-text" role="alert" hidden></p>
+
+    <!-- Weekly Grid -->
+    <div class="card">
+      <p id="weekLabel" class="date-text">This week</p>
+      <div id="weeklySchedule" class="weekly-schedule"></div>
+
+      <div class="legend">
+        <span><i class="box green"></i> power on</span>
+        <span>
+          <i class="box dark"></i>
+          load-shedding · <span id="offHoursText">7 hours off today</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Compare Two Areas -->
+    <div class="card">
+      <h3>Compare with another area</h3>
+
+      <div class="schedule-filters">
+        <select id="compareSelect" aria-label="Choose an area to compare"></select>
+      </div>
+
+      <div id="compareSchedule" class="weekly-schedule"></div>
+      <p id="compareText" class="date-text"></p>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
